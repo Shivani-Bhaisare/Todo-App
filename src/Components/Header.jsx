@@ -3,7 +3,7 @@ import { SiReact, SiRedux, SiFramer } from 'react-icons/si'
 
 const Header = () => {
   return (
-    <header className="pt-10 pb-6">
+    <header className="pt-4 pb-6">
       <div className="max-w-3xl mx-auto text-center">
         <h1 className="text-7xl font-bold tracking-wider text-[#7581bb]">
           TODO APP

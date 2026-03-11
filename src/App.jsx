@@ -72,7 +72,7 @@ const App = () => {
     setTodos((prev) => prev.map((t) => (t.id === id ? { ...t, title } : t)));
   const del = (id) => setTodos((prev) => prev.filter((t) => t.id !== id));
   return (
-    <div className="min-h-full ">
+    <div className="h-screen">
       <Header />
 
       <main className="max-w-3xl mx-auto px-4">
@@ -86,7 +86,7 @@ const App = () => {
           <FilterSelect value={filter} onChange={setFilter} />
         </div>
 
-        <section className="mt-6 space-y-4">
+        <section className="mt-0 space-y-1">
           {filtered.length === 0 ? (
             <p className="text-center text-2xl text-slate-500">
               No tasks here — add one !
